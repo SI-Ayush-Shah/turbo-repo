@@ -1,0 +1,27 @@
+{
+  "name": "turbo-repo",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "check-types": "turbo run check-types",
+    "co:login": "aws codeartifact login --tool npm --domain si-packages --domain-owner 572143828798 --repository si-artifact-repo-use1 --region us-east-1 --profile sportz"
+  },
+  "devDependencies": {
+    "@types/multer": "^1.4.12",
+    "backend": "^0.0.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.4.4",
+    "typescript": "5.8.2"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@editorjs/editorjs": "^2.30.8",
+    "@google/generative-ai": "^0.24.1"
+  }
+}
